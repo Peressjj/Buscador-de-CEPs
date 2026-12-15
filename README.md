@@ -2,6 +2,9 @@
   <img src="./assets/banner.png" alt="Banner do Buscador de CEPs" width="100%">
 </p>
 
+<p align="center">
+  <img src="./assets/diagram.png" alt="Diagrama do Buscador de CEPs" width="100%">
+</p>
 
 # Buscador de CEPs:
 Projeto simples que consulta um CEP digitado pelo usuário e mostra o endereço correspondente, usando uma API pública.
